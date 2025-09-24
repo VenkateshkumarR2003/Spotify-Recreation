@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify Clone</title>
+  <link rel="stylesheet" href="spotify.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<div class="toggle-btn">☰</div>
+<body>
+
+  <div class="sidebar">
+    <div class="logo">
+      <i class="fab fa-spotify" style="color:#1db954; font-size: 32px;"></i>
+      <span class="spotify-text">Spotify</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="#"><i class="fas fa-search"></i> Search</a></li>
+      <li><a href="#"><i class="fas fa-book"></i> Your Library</a></li>
+    </ul>
+    <button class="create-btn"><i class="fas fa-plus"></i> Create Playlist</button>
+    <button class="liked-btn"><i class="fas fa-heart"></i> Liked Songs</button>
+  </div>
+ 
+  <div class="main-content">
+
+    <div class="top-container">
+      <div class="topbar">
+        <div class="top-search">
+          <input type="text" placeholder="Search for songs, artists...">
+        </div>
+        <div class="profile">
+          <img src="images/IMG_0620.JPG" alt="Profile" class="profile-pic">
+          <div class="profile-menu">
+            <ul>
+              <li>Account</li>
+              <li>Settings</li>
+              <li>Premium</li>
+              <li class="logout">Log out</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <header class="hero">
+        <div class="hero-content">
+          <h1>Today's Top Hits</h1>
+          <p>Vinnaithaandi Varuvaayaa and more....</p>
+          <button class="hero-play-btn">▶ Play</button>
+        </div>
+      </header>
+    </div>
+
+    <section class="banner">
+      <div class="banner-card" style="background-image: url('images/English/1 (10).jpg');">
+        <p class="banner-title">Discover Weekly</p>
+      </div>
+      <div class="banner-card" style="background-image: url('images/English/1 (12).jpg');">
+        <p class="banner-title">Release Radar</p>
+      </div>
+      <div class="banner-card" style="background-image: url('images/English/1 (1).jpg');">
+        <p class="banner-title">Top Charts</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Trending Now</h2>
+      <div class="card-row">
+        <div class="card fade-in">
+          <div class="card-image">
+            <img src="images/Trending/4 (1).jpg" alt="">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Dude</p>
+        </div>
+        <div class="card fade-in">
+          <div class="card-image">
+            <img src="images/Trending/4 (2).jpg" alt="">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Neetho</p>
+        </div>
+        <div class="card fade-in">
+          <div class="card-image">
+            <img src="images/Trending/4 (7).jpg" alt="">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Aasai</p>
+        </div>
+        <div class="card fade-in">
+          <div class="card-image">
+            <img src="images/Trending/4 (6).jpg" alt="">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>So baby</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Recently Played</h2>
+      <div class="card-row">
+        <div class="card fade-in">
+          <div class="card-image">
+            <img src="images/Trending/2 (6).jpg" alt="">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Poradalam</p>
+        </div>
+        <div class="card fade-in">
+          <div class="card-image">
+            <img src="images/Trending/2 (15).jpg" alt="">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Maruvaarthai</p>
+        </div>
+        <div class="card fade-in">
+          <div class="card-image">
+            <img src="images/Trending/2 (17).jpg" alt="">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Raataan Lambiyan </p>
+        </div>
+        <div class="card fade-in">
+          <div class="card-image">
+            <img src="images/Trending/2 (8).jpg" alt="">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Un Paarvayil</p>
+        </div>
+        <div class="card fade-in">
+          <div class="card-image">
+            <img src="images/Trending/2 (9).jpg" alt="">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Melancholy</p>
+        </div>
+        <div class="card fade-in">
+          <div class="card-image">
+            <img src="images/Trending/2 (11).jpg" alt="">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Jalabulajangu</p>
+        </div>
+        <div class="card fade-in">
+          <div class="card-image">
+            <img src="images/Trending/2 (7).jpg" alt="">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Onnum Puriyala</p>
+        </div>
+        <div class="card fade-in">
+          <div class="card-image">
+            <img src="images/Trending/2 (2).jpg" alt="">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Merise Merise</p>
+        </div>
+        <div class="card fade-in">
+          <div class="card-image">
+            <img src="images/Trending/2 (3).jpg" alt="">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Oru Paarvaiyil</p>
+        </div>
+        <div class="card fade-in">
+          <div class="card-image">
+            <img src="images/Trending/2 (4).jpg" alt="">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>billa theme</p>
+        </div>
+        <div class="card fade-in">
+          <div class="card-image">
+            <img src="images/Trending/2 (5).jpg" alt="">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>boys</p>
+        </div>
+        
+      </div>
+    </section>
+
+    <section>
+      <h2>Recommended For You</h2>
+      <div class="card-row">
+        <div class="card fade-in">
+          <div class="card-image">
+            <img src="images/Trending/2 (13).jpg" alt="">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Top Hits</p>
+        </div>
+        <div class="card fade-in">
+          <div class="card-image">
+            <img src="images/Trending/2 (14).jpg" alt="">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Workout</p>
+        </div>
+        <div class="card fade-in">
+          <div class="card-image">
+            <img src="images/Trending/4 (8).jpg" alt="">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Melody</p>
+        </div>
+        <div class="card fade-in">
+          <div class="card-image">
+            <img src="images/Trending/4 (4).jpg" alt="">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Love</p>
+        </div>
+        <div class="card fade-in">
+          <div class="card-image">
+            <img src="images/Trending/2 (1).jpg" alt="">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Old hits</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Popular Artists</h2>
+      <div class="artist-container">
+        <div class="artist fade-in">
+          <div class="artist-image">
+            <img src="images/Artists/3 (7).jpg" alt="Artist 1">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Silambarasan TR</p>
+        </div>
+        <div class="artist fade-in">
+          <div class="artist-image">
+            <img src="images/Artists/3 (9).jpg" alt="Artist 2">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Hiphop Tamizha</p>
+        </div>
+        <div class="artist fade-in">
+          <div class="artist-image">
+            <img src="images/Artists/3 (3).jpg" alt="Artist 1">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Anirudh Ravichander</p>
+        </div>
+         <div class="artist fade-in">
+          <div class="artist-image">
+            <img src="images/Artists/3 (10).jpg" alt="Artist 1">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>A R Rahman</p>
+        </div>
+        <div class="artist fade-in">
+          <div class="artist-image">
+            <img src="images/Artists/3 (12).jpg" alt="Artist 1">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Shreya Ghoshal</p>
+        </div>
+        <div class="artist fade-in">
+          <div class="artist-image">
+            <img src="images/Artists/3 (8).jpg" alt="Artist 1">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Vijay Antony</p>
+        </div>
+        <div class="artist fade-in">
+          <div class="artist-image">
+            <img src="images/Artists/3 (5).jpg" alt="Artist 1">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>GV Prakash</p>
+        </div>
+        <div class="artist fade-in">
+          <div class="artist-image">
+            <img src="images/Artists/3 (11).jpg" alt="Artist 1">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Chinmayi</p>
+        </div>
+        <div class="artist fade-in">
+          <div class="artist-image">
+            <img src="images/Artists/3 (13).jpg" alt="Artist 1">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>K S Chithra</p>
+        </div>
+        <div class="artist fade-in">
+          <div class="artist-image">
+            <img src="images/Artists/3 (6).jpg" alt="Artist 1">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Imman D</p>
+        </div>
+        <div class="artist fade-in">
+          <div class="artist-image">
+            <img src="images/Artists/3 (4).jpg" alt="Artist 1">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Ilaiyaraaja</p>
+        </div>
+        <div class="artist fade-in">
+          <div class="artist-image">
+            <img src="images/Artists/3 (2).jpg" alt="Artist 1">
+            <button class="play-btn">▶</button>
+          </div>
+          <p>Devi Sri Prasad</p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <div class="music-player">
+    <div class="song-info">
+      <img src="images/Trending/4.jpg" alt="">
+      <div>
+        <p class="song-title">Anbil Avan</p>
+        <p class="song-artist">Chinmayi, Devan Ekambaram</p>
+      </div>
+    </div>
+    <div class="controls">
+      <button>⏮</button>
+      <button class="play-btn-main">▶</button>
+      <button>⏭</button>
+    </div>
+    <div class="volume">
+      <input type="range" min="0" max="100">
+    </div>
+  </div>
+
+  <script src="spotify.js"></script>
+</body>
+</html>
